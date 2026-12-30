@@ -1,3 +1,8 @@
 #
 msgid ""
 msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:ir.message,text:missing_payment_term"
+msgid "Party \"%(party)s\" (%(party_id)s) must be a Payment term!"
+msgstr ""
+"Debe definir un plazo de pago para el tercero \"%(party)s\" (%(party_id)s)."
